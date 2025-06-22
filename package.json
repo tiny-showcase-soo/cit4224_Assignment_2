@@ -8,5 +8,9 @@
     "matter": "^0.2.0",
     "p5": "^2.0.3",
     "three": "^0.177.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "compile": "sass ./utils/scss:./utils/css"
   }
 }
