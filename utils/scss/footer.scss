@@ -1,0 +1,46 @@
+@use 'variable' as *;
+
+.Footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+
+    > :nth-child(1) {
+        align-items: flex-start;
+    }
+
+    > :nth-child(2) {
+        align-items: flex-end;
+    }
+    
+    > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        width: 30%;
+        height: 60%;
+
+        > img {
+            width: 150px;
+            aspect-ratio: 3/2;
+            object-fit: cover;
+            margin: 0 auto 0 $nonres_spacing_small;
+            mix-blend-mode: multiply;
+        }
+
+        > a {
+            text-decoration: none;
+            color: $standard_black;
+        }
+
+        > iframe {
+            width:  $nonres_width_medium;
+            aspect-ratio: 3/2;
+        }
+
+    }
+
+}
+
