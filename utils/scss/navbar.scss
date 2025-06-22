@@ -1,0 +1,49 @@
+@use 'variable' as *;
+
+.Navbar {
+    position: relative;
+    top: calc($nonres_spacing_small*1.5);
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    border-radius: $nonres_border_radius_small;
+    width: $res_width_large;
+    height: $nonres_height_small;
+    overflow: visible;
+    background: linear-gradient(90deg, $standard_cyan, $standard_purple);
+
+    > img {
+        width: 150px;
+        aspect-ratio: 3/2;
+        object-fit: cover;
+        margin: 0 auto 0 $nonres_spacing_small;
+        mix-blend-mode: multiply;
+    }
+
+    > a {
+        position: relative;
+        text-decoration: none;
+        font-size: $nonres_font_size_small;
+        color: white;
+        margin: 0 $nonres_spacing_small;
+    }
+
+    a::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        width: 0%;
+        height: 1px;
+        background-color: white;
+        transition: width $standard_transition_speed;
+    }
+
+    > a:hover::before{
+        width: 100%;        
+    }
+}
+
+
+
