@@ -55,13 +55,22 @@
             width:  $nonres_width_medium;
             aspect-ratio: 3/2;
         }
+    }
 
-        @media (max-width: 1200px) {
+    @media (max-width: 1200px) {
+        > div {
             > iframe {
                 width: calc($nonres_width_medium*0.75);
             }
         }
 
+        @media (max-width: 600px) {
+            flex-direction: column;
+
+            > div {
+                width: 90%;
+            }
+        }
     }
 
 }

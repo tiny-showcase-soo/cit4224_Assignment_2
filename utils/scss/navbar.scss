@@ -95,6 +95,12 @@
                 margin: 0 calc($nonres_spacing_small*2);
             }
         }
+
+        @media (max-width: 600px) {
+            > nav {
+                width: calc($nonres_width_medium*0.75);
+            }
+        }
     }
 }
 

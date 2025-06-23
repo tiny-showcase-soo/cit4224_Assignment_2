@@ -52,5 +52,13 @@
     width: 300px;
   }
 }
+@media (max-width: 1200px) and (max-width: 600px) {
+  .Footer {
+    flex-direction: column;
+  }
+  .Footer > div {
+    width: 90%;
+  }
+}
 
 /*# sourceMappingURL=footer.css.map */

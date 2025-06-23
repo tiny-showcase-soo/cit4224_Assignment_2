@@ -86,5 +86,10 @@
     margin: 0 40px;
   }
 }
+@media (max-width: 1200px) and (max-width: 600px) {
+  .Navbar > nav {
+    width: 300px;
+  }
+}
 
 /*# sourceMappingURL=navbar.css.map */
