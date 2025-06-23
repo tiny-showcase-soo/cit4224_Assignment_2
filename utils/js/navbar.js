@@ -46,14 +46,18 @@ for (let i = 0; i < links.length; i++) {
 }
 
 $("body").prepend(`
-    <nav class="Navbar">
-        <img src=${LOGO} alt="logo"/>
-        ${
-            filtered_links.map(link => (
-                `<a href="${link.link}" alt="${link.name}">${link.name}</a>`
-            )).join('')
-        }
-    </nav>
+    <div class="Navbar">
+        <div></div>
+        <div></div>
+        <nav>
+            <img src=${LOGO} alt="logo"/>
+            ${
+                filtered_links.map(link => (
+                    `<a href="${link.link}" alt="${link.name}">${link.name}</a>`
+                )).join('')
+            }
+        </nav>
+    </div>
 `)
 
 
