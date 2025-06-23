@@ -56,6 +56,12 @@
             aspect-ratio: 3/2;
         }
 
+        @media (max-width: 1200px) {
+            > iframe {
+                width: calc($nonres_width_medium*0.75);
+            }
+        }
+
     }
 
 }

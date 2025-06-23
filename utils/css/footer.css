@@ -47,5 +47,10 @@
   width: 400px;
   aspect-ratio: 3/2;
 }
+@media (max-width: 1200px) {
+  .Footer > div > iframe {
+    width: 300px;
+  }
+}
 
 /*# sourceMappingURL=footer.css.map */

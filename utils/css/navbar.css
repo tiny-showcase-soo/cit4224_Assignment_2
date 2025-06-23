@@ -67,6 +67,7 @@
     top: 0;
   }
   .Navbar > nav {
+    display: none;
     top: 0;
     left: calc(-20px * 2);
     flex-direction: column;
@@ -83,9 +84,6 @@
   }
   .Navbar > nav > a {
     margin: 0 40px;
-  }
-  .Navbar > div {
-    display: flex;
   }
 }
 
