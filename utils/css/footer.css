@@ -26,8 +26,22 @@
   mix-blend-mode: multiply;
 }
 .Footer > div > a {
+  position: relative;
   text-decoration: none;
   color: rgb(40, 40, 40);
+}
+.Footer > div > a::before {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: rgb(40, 40, 40);
+  transition: width 0.3s ease;
+}
+.Footer > div > a:hover::before {
+  width: 100%;
 }
 .Footer > div > iframe {
   width: 400px;

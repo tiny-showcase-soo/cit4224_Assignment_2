@@ -31,8 +31,24 @@
         }
 
         > a {
+            position: relative;
             text-decoration: none;
             color: $standard_black;
+        }
+
+        > a::before {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0%;
+            height: 1px;
+            background-color: $standard-black;
+            transition: width $standard_transition_speed;
+        }
+
+        > a:hover::before {
+            width: 100%;
         }
 
         > iframe {

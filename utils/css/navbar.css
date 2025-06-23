@@ -1,5 +1,5 @@
 .Navbar {
-  position: relative;
+  position: fixed;
   top: 30px;
   display: flex;
   flex-direction: row;
