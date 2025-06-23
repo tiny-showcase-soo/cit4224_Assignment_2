@@ -1,3 +1,30 @@
-
+.Banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80vw;
+  height: 90vh;
+}
+.Banner img {
+  object-fit: cover;
+  border-radius: 10px;
+}
+.Banner > img {
+  margin-right: 20px;
+}
+.Banner > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.Banner > div > img {
+  width: 100%;
+  height: 47.5%;
+}
+.Banner > :is(div, img) {
+  width: 47.5%;
+  height: 65%;
+}
 
 /*# sourceMappingURL=index.css.map */

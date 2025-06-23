@@ -1,6 +1,38 @@
+@use 'variable' as *;
 
+.Banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: $res_width_large;
+    height: 90vh;
 
+    img {
+        object-fit: cover;
+        border-radius: $nonres_border_radius_small;
+    }
 
+    > img {
+        margin-right: $nonres_spacing_small;
+    }
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+
+        > img {
+            width: 100%;
+            height: 47.5%;
+        }
+    }
+
+    > :is(div, img) {
+        width: 47.5%;
+        height: 65%;
+    }
+}
 
 
 

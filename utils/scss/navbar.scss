@@ -24,8 +24,8 @@
         background: linear-gradient(90deg, $standard_cyan, $standard_purple);
 
         > img {
-            width: 150px;
-            aspect-ratio: 3/2;
+            width: 100px;
+            aspect-ratio: 1/1;
             object-fit: cover;
             margin: 0 auto 0 $nonres_spacing_small;
             mix-blend-mode: multiply;
