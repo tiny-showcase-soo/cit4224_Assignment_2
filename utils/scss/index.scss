@@ -1,7 +1,7 @@
 @use 'variable' as *;
 
 .Banner {
-    display: flex;
+    display: none;
     justify-content: center;
     align-items: center;
     width: $res_width_large;
@@ -32,7 +32,59 @@
         width: 47.5%;
         height: 65%;
     }
+
+    @media (min-width: 1200px) {
+        display: flex;
+    }
 }
+
+.Banner2 {
+    display: none;
+    flex-direction: column;
+    position: relative;
+    width: 100vw;
+    height: 80vh;
+
+    > .swiper-wrapper {
+        display: flex;
+        transition: transform 0.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+        will-change: transform;
+
+        > .swiper-slide {
+            min-width: 100%;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        > .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    > .swiper-paginate {
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        width: 100%;
+        height: $nonres_spacing_small;
+
+        > span {
+            border: 3px solid $standard_purple;
+            background-color: $standard_cyan;
+        }
+    }
+
+    @media (max-width: 1200px) {
+        display: flex;
+    }
+}
+
+
 
 
 
