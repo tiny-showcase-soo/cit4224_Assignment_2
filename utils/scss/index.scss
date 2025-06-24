@@ -6,7 +6,7 @@
     align-items: center;
     font-size: $nonres_font_size_medium;
     width: $res_width_large;
-    height: 90vh;
+    height: 100vh;
 
     p {
         position: absolute;
@@ -85,7 +85,7 @@
     position: relative;
     font-size: $nonres_font_size_medium;
     width: 100vw;
-    height: 80vh;
+    height: 100vh;
 
     > .swiper-wrapper {
         display: flex;
@@ -148,6 +148,7 @@
         display: flex;
         justify-content: center;
         align-items: flex-end;
+        background-color: $standard_black;
         width: 100%;
         height: $nonres_spacing_small;
 
