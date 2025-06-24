@@ -56,7 +56,6 @@
     }
 
     > div {
-        display: none;
         position: absolute;
         top: 0;
         left: 0;
@@ -75,7 +74,6 @@
         top: 0;
 
         > nav {
-            display: none;
             top: 0;
             left: calc(-#{$nonres_spacing_small} * 2);
             flex-direction: column;
