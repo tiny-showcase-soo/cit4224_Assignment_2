@@ -70,6 +70,7 @@ $("body").prepend(`
     </div>
 `)
 
+// !! Find a way to make resize event listener without creating glitch effect
 let NavbarCalc = $(".Navbar > nav")[0].getBoundingClientRect()
 let NavbarWidth = NavbarCalc.width
 let NavbarHeight = NavbarCalc.height
@@ -88,7 +89,7 @@ if (tabletWidth.matches) {
         ".Navbar",
         {
             type: "y",
-            bounds: {minY: -NavbarHeight + NavbarHeight/10, maxY: 0},
+            bounds: {minY: -NavbarHeight + NavbarHeight/15, maxY: 0},
             inertia: true
         }
     )
