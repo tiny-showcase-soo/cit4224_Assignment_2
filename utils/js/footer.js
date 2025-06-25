@@ -2,45 +2,37 @@ import LOGO from '../image/logo.png'
 
 let pathName = window.location.pathname
 
-if (pathName == '/index.html') pathName = '/'
-
 let links = [
     {
-        path: '/',
         name: 'HOME',
-        link: '../index.html'
+        link: '/index.html'
     },
     {
-        path: '/profile.html',
         name: 'PROFILE',
-        link: './profile.html'
+        link: '/page/profile.html'
     },
     {
-        path: '/product.html',
         name: 'PRODUCT',
-        link: './product.html'
+        link: '/page/product.html'
     },
     {
-        path: 'contact.html',
         name: 'CONTACT',
-        link: './contact.html'
+        link: '/page/contact.html'
     },
     {
-        path: '/about.html',
         name: 'ABOUT',
-        link: './about.html'
+        link: '/page/about.html'
     },
     {
-        path: '/login.html',
         name: 'LOGIN',
-        link: './login.html'
+        link: '/page/login.html'
     }
 ]
 
 let filtered_links = []
 
 for (let i = 0; i < links.length; i++) {
-    if (pathName != links[i].path) {
+    if (pathName != links[i].link) {
         filtered_links.push(links[i])
     }
 }
