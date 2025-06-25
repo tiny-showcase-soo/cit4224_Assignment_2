@@ -95,5 +95,34 @@ if (tabletWidth.matches) {
     )
 }
 
+let mainNavbarBottom = $(".Navbar")[0].getBoundingClientRect().bottom
+let scrollY = window.scrollY
+let newScrollY
+if (window.matchMedia('(min-width: 1200px)').matches) {
+    window.addEventListener("scroll", ()=>{
+        newScrollY = window.scrollY
+        if (newScrollY > scrollY) {
+            gsap.to(
+                ".Navbar",
+                {
+                    duration: 0.5,
+                    delay: 0.5,
+                    y: -mainNavbarBottom-10
+                }
+            )
+            scrollY = newScrollY
+        } else if (newScrollY < scrollY) {
+            gsap.to(
+                ".Navbar",
+                {
+                    duration: 0.5,
+                    delay: 0.5,
+                    y: 0
+                }
+            )
+            scrollY = newScrollY
+        }
+    })
+}
 
 
