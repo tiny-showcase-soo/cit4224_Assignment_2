@@ -127,42 +127,98 @@ gltfLoader.load(
     mesh => {
         const meshes1 = []
         const meshes2 = []
-        let positionX = -15
 
-        console.log(mesh.scene)
+        if (window.matchMedia('(min-width: 1200px)').matches) {
+            let positionSpacing = -15
 
-        for (let i = 0; i < 4; i++) {
-            const clonedMesh = mesh.scene.clone()
-            
-            clonedMesh.rotation.y = Math.PI;
-            clonedMesh.rotation.x = -Math.PI / 2;
-            clonedMesh.rotation.z = -Math.PI / 2;
+            for (let i = 0; i < 4; i++) {
+                const clonedMesh = mesh.scene.clone()
+                
+                clonedMesh.rotation.y = Math.PI;
+                clonedMesh.rotation.x = -Math.PI / 2;
+                clonedMesh.rotation.z = -Math.PI / 2;
 
-            const wrapper = new THREE.Object3D();
-            wrapper.add(clonedMesh);
-            
-            wrapper.position.y = 10
-            wrapper.position.x = positionX + i*10
+                const wrapper = new THREE.Object3D();
+                wrapper.add(clonedMesh);
+                
+                wrapper.position.y = 10
+                wrapper.position.x = positionSpacing + i*10
 
-            scene.add(wrapper)
-            meshes1.push(wrapper)
-        }
+                scene.add(wrapper)
+                meshes1.push(wrapper)
+            }
 
-        for (let i = 0; i < 4; i++) {
-            const clonedMesh = mesh.scene.clone()
-            
-            clonedMesh.rotation.y = Math.PI;
-            clonedMesh.rotation.x = -Math.PI / 2;
-            clonedMesh.rotation.z = -Math.PI / 2;
+            for (let i = 0; i < 4; i++) {
+                const clonedMesh = mesh.scene.clone()
+                
+                clonedMesh.rotation.y = Math.PI;
+                clonedMesh.rotation.x = -Math.PI / 2;
+                clonedMesh.rotation.z = -Math.PI / 2;
 
-            const wrapper = new THREE.Object3D();
-            wrapper.add(clonedMesh);
-            
-            wrapper.position.y = -2
-            wrapper.position.x = positionX + i*10
+                const wrapper = new THREE.Object3D();
+                wrapper.add(clonedMesh);
+                
+                wrapper.position.y = -2
+                wrapper.position.x = positionSpacing + i*10
 
-            scene.add(wrapper)
-            meshes2.push(wrapper)
+                scene.add(wrapper)
+                meshes2.push(wrapper)
+            }
+        } else if (window.matchMedia('(max-width: 1200px) and (min-width: 600px)').matches) {
+            let positionSpacing = -5
+
+            for (let i = 0; i < 3; i++) {
+                const clonedMesh = mesh.scene.clone()
+                
+                clonedMesh.rotation.y = Math.PI;
+                clonedMesh.rotation.x = -Math.PI / 2;
+                clonedMesh.rotation.z = -Math.PI / 2;
+
+                const wrapper = new THREE.Object3D();
+                wrapper.add(clonedMesh);
+                
+                wrapper.position.y = positionSpacing + i*10
+                wrapper.position.x = -6
+
+                scene.add(wrapper)
+                meshes1.push(wrapper)
+            }
+
+            for (let i = 0; i < 3; i++) {
+                const clonedMesh = mesh.scene.clone()
+                
+                clonedMesh.rotation.y = Math.PI;
+                clonedMesh.rotation.x = -Math.PI / 2;
+                clonedMesh.rotation.z = -Math.PI / 2;
+
+                const wrapper = new THREE.Object3D();
+                wrapper.add(clonedMesh);
+                
+                wrapper.position.y = positionSpacing + i*10
+                wrapper.position.x = 6
+
+                scene.add(wrapper)
+                meshes2.push(wrapper)
+            }
+        } else if (window.matchMedia('(max-width: 600px)').matches) {
+            let positionSpacing = 0
+
+            for (let i = 0; i < 2; i++) {
+                const clonedMesh = mesh.scene.clone()
+                
+                clonedMesh.rotation.y = Math.PI;
+                clonedMesh.rotation.x = -Math.PI / 2;
+                clonedMesh.rotation.z = -Math.PI / 2;
+
+                const wrapper = new THREE.Object3D();
+                wrapper.add(clonedMesh);
+                
+                wrapper.position.y = positionSpacing + i*13
+                wrapper.position.x = 0
+
+                scene.add(wrapper)
+                meshes1.push(wrapper)
+            }
         }
 
         renderer.render(scene, camera);
