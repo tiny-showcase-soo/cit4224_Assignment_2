@@ -6,10 +6,6 @@ import LOGO from '../image/logo.png'
 
 gsap.registerPlugin(Draggable, InertiaPlugin)
 
-const laptopWidth = window.matchMedia('(min-width: 1200px)')
-const tabletWidth = window.matchMedia('(min-width: 600px) and (max-width: 1200px)')
-const phoneWidth = window.matchMedia('(max-width: 600px)')
-
 let pathName = window.location.pathname
 
 if (pathName == '/index.html') pathName = '/'
@@ -75,7 +71,7 @@ let NavbarCalc = $(".Navbar > nav")[0].getBoundingClientRect()
 let NavbarWidth = NavbarCalc.width
 let NavbarHeight = NavbarCalc.height
 
-if (tabletWidth.matches) {
+if (window.matchMedia('(min-width: 600px) and (max-width: 1200px)').matches) {
     Draggable.create(
         ".Navbar",
         {
@@ -84,7 +80,7 @@ if (tabletWidth.matches) {
             inertia: true
         }
     )
-} else if (phoneWidth.matches) {
+} else if (window.matchMedia('(max-width: 600px)').matches) {
     Draggable.create(
         ".Navbar",
         {
