@@ -101,7 +101,7 @@ let newScrollY
 if (window.matchMedia('(min-width: 1200px)').matches) {
     window.addEventListener("scroll", ()=>{
         newScrollY = window.scrollY
-        if (newScrollY > scrollY) {
+        if (newScrollY > scrollY+100) {
             gsap.to(
                 ".Navbar",
                 {
@@ -111,7 +111,7 @@ if (window.matchMedia('(min-width: 1200px)').matches) {
                 }
             )
             scrollY = newScrollY
-        } else if (newScrollY < scrollY) {
+        } else if (newScrollY < scrollY-100) {
             gsap.to(
                 ".Navbar",
                 {
