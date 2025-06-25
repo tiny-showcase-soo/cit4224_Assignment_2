@@ -1,6 +1,7 @@
 @use 'variable' as *;
 
 .Banner {
+    position: relative;
     display: none;
     justify-content: center;
     align-items: center;
@@ -8,6 +9,7 @@
     width: $res_width_large;
     height: 100vh;
     pointer-events: auto;
+    z-index: -1;
 
     p {
         position: absolute;
@@ -81,6 +83,7 @@
 }
 
 .Banner2 {
+    position: relative;
     display: none;
     flex-direction: column;
     position: relative;
@@ -88,6 +91,7 @@
     width: 100vw;
     height: 100vh;
     pointer-events: auto;
+    z-index: -1;
 
     > .swiper-wrapper {
         display: flex;
@@ -180,6 +184,7 @@
     height: 100vh;
     clip-path: circle(0% at 50% 50%);
     background-color: $standard_cyan;
+    z-index: 0;
 
     > canvas {
         position: absolute;

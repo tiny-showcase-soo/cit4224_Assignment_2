@@ -1,4 +1,5 @@
 .Banner {
+  position: relative;
   display: none;
   justify-content: center;
   align-items: center;
@@ -6,6 +7,7 @@
   width: 80vw;
   height: 100vh;
   pointer-events: auto;
+  z-index: -1;
 }
 .Banner p {
   position: absolute;
@@ -69,6 +71,7 @@
 }
 
 .Banner2 {
+  position: relative;
   display: none;
   flex-direction: column;
   position: relative;
@@ -76,6 +79,7 @@
   width: 100vw;
   height: 100vh;
   pointer-events: auto;
+  z-index: -1;
 }
 .Banner2 > .swiper-wrapper {
   display: flex;
@@ -158,6 +162,7 @@
   height: 100vh;
   clip-path: circle(0% at 50% 50%);
   background-color: #00D2BD;
+  z-index: 0;
 }
 .Product > canvas {
   position: absolute;

@@ -74,21 +74,7 @@ gsap.to(
             scrub: true,
             pinSpacing: false,
             start: "top top",
-            end: "bottom top",
-            onComplete: ()=>{
-                gsap.to(
-                    ".Product",
-                    {
-                        scrollTrigger: {
-                            trigger: ".Product",
-                            pin: true,
-                            pinSpacing: false,
-                            start: "bottom top",
-                            end: `bottom+=${windowHeight} top`,
-                        }
-                    }
-                )
-            }
+            end: "bottom top"
         }
     }
 )
