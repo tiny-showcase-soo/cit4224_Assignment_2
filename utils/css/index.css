@@ -149,11 +149,68 @@
 
 .Product {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
   top: -100vh;
   width: 100vw;
   height: 100vh;
   clip-path: circle(0% at 50% 50%);
   background-color: #00D2BD;
+}
+.Product > canvas {
+  position: absolute;
+}
+.Product > div {
+  display: none;
+}
+@media (min-width: 1200px) {
+  .Product > div:nth-of-type(1),
+  .Product > div:nth-of-type(2) {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    width: 75%;
+    height: 35%;
+  }
+}
+@media (min-width: 600px) and (max-width: 1200px) {
+  .Product {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .Product > div:nth-of-type(3),
+  .Product > div:nth-of-type(4) {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    width: 33%;
+    height: 100%;
+  }
+  .Product > div:nth-of-type(3) > p,
+  .Product > div:nth-of-type(4) > p {
+    margin: 63% 0 12% 0;
+  }
+}
+@media (max-width: 600px) {
+  .Product {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+  .Product > div:nth-of-type(5) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  .Product > div:nth-of-type(5) > p {
+    margin: 220% 0 130% 0;
+  }
 }
 
 /*# sourceMappingURL=index.css.map */

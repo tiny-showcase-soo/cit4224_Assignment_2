@@ -158,7 +158,7 @@ gltfLoader.load(
                 const wrapper = new THREE.Object3D();
                 wrapper.add(clonedMesh);
                 
-                wrapper.position.y = -2
+                wrapper.position.y = -3
                 wrapper.position.x = positionSpacing + i*10
 
                 scene.add(wrapper)
