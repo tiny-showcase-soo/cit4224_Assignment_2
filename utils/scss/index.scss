@@ -7,6 +7,7 @@
     font-size: $nonres_font_size_medium;
     width: $res_width_large;
     height: 100vh;
+    pointer-events: auto;
 
     p {
         position: absolute;
@@ -86,6 +87,7 @@
     font-size: $nonres_font_size_medium;
     width: 100vw;
     height: 100vh;
+    pointer-events: auto;
 
     > .swiper-wrapper {
         display: flex;
@@ -161,6 +163,19 @@
     @media (max-width: 1200px) {
         display: flex;
     }
+}
+
+.pin-spacer { /* this class is auto created by gsap */
+  pointer-events: none;
+}
+
+.Product {
+    position: relative;
+    top: -100vh;
+    width: 100vw;
+    height: 100vh;
+    clip-path: circle(0% at 50% 50%);
+    background-color: $standard_cyan;
 }
 
 
