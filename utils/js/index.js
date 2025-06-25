@@ -2,8 +2,19 @@ import Swiper from 'swiper/bundle'
 import 'swiper/css/bundle'
 import gsap from 'gsap'
 import {ScrollTrigger} from 'gsap/ScrollTrigger'
+import Lenis from 'lenis'
 
 gsap.registerPlugin(ScrollTrigger) 
+
+const lenis = new Lenis({
+    duration: 2
+})
+
+function raf(time) {
+  lenis.raf(time)
+  requestAnimationFrame(raf)
+}
+requestAnimationFrame(raf)
 
 new Swiper (
     ".Banner2",
@@ -58,19 +69,20 @@ gsap.to(
             pinSpacing: false,
             start: "top top",
             end: "bottom top",
-        }
-    }
-)
-
-gsap.to(
-    ".Product",
-    {
-        scrollTrigger: {
-            trigger: ".Product",
-            pin: true,
-            pinSpacing: false,
-            start: "bottom top",
-            end: `bottom+=${windowHeight} top`,
+            onComplete: ()=>{
+                gsap.to(
+                    ".Product",
+                    {
+                        scrollTrigger: {
+                            trigger: ".Product",
+                            pin: true,
+                            pinSpacing: false,
+                            start: "bottom top",
+                            end: `bottom+=${windowHeight} top`,
+                        }
+                    }
+                )
+            }
         }
     }
 )
