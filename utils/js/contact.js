@@ -11,20 +11,9 @@ function raf(time) {
 }
 requestAnimationFrame(raf)
 
-// Wait for DOM to be ready
 document.addEventListener('DOMContentLoaded', function() {
-    // form - try both form and button
     $('.Email > form').on("submit", function(event){
         event.preventDefault()
-        console.log('Form submission prevented') // Debug log
-        return false; // Extra prevention
-    })
-    
-    // Also prevent on button click
-    $('.Email button[type="submit"]').on("click", function(event){
-        event.preventDefault()
-        console.log('Button click prevented')
-        return false;
     })
 
     // chat

@@ -6,15 +6,33 @@
     <title>Login | CupPaTea</title>
 
     <link rel="stylesheet" href="../utils/css/default.css"/>
-    <link rel="stylesheet" href="../utils/css/navbar.css"/>
     <link rel="stylesheet" href="../utils/css/login.css"/>
 </head>
 <body>
     
+    <div class="Login">
+        <form method="POST">
+            <img src="/utils/image/logo.png" alt="Logo"/>
+            <div>
+                <div>
+                    <label for="email">EMAIL :</label>
+                    <input type="text" id="email"/>
+                </div>
+                <div>
+                    <label for="password">PASSWORD :</label>
+                    <input type="text" id="password"/>
+                </div>
+            </div>
+            <button type="submit">SUBMIT</button>
+        </form>
 
+        <div>
+            <a href="/index.html" alt="Home">Back to Home Page</a>
+            <a href="/page/register.html" alt="Register">Do not have an account yet?</a>
+        </div>
+    </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="../utils/js/navbar.js" type="module"></script>
     <script src="../utils/js/login.js"></script>
 </body>
 </html>

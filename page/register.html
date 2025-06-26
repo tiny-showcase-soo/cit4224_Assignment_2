@@ -6,15 +6,37 @@
     <title>Register Now | CupPaTea</title>
 
     <link rel="stylesheet" href="../utils/css/default.css"/>
-    <link rel="stylesheet" href="../utils/css/navbar.css"/>
     <link rel="stylesheet" href="../utils/css/register.css"/>
 </head>
 <body>
     
+    <div class="Register">
+        <form method="POST">
+            <img src="/utils/image/logo.png" alt="Logo"/>
+            <div>
+                <div>
+                    <label for="username">USERNAME :</label>
+                    <input type="text" id="username"/>
+                </div>
+                <div>
+                    <label for="email">EMAIL :</label>
+                    <input type="text" id="email"/>
+                </div>
+                <div>
+                    <label for="password">PASSWORD :</label>
+                    <input type="text" id="password"/>
+                </div>
+            </div>
+            <button type="submit">SUBMIT</button>
+        </form>
 
+        <div>
+            <a href="/index.html" alt="Home">Back to Home Page</a>
+            <a href="/page/login.html" alt="Login">Already have an account?</a>
+        </div>
+    </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="../utils/js/navbar.js" type="module"></script>
     <script src="../utils/js/register.js"></script>
 </body>
 </html>

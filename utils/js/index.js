@@ -62,8 +62,6 @@ if (window.matchMedia('(min-width: 1200px)').matches) {
 
 // products
 
-let windowHeight = window.innerHeight
-
 gsap.to(
     ".Product",
     {
