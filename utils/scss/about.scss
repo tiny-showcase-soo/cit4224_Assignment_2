@@ -1,0 +1,51 @@
+@use 'variable' as *;
+
+.Founder {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: $res_width_large;
+    min-height: 100vh;
+
+    > img {
+        width: $nonres_width_medium;
+        aspect-ratio: 2/3;
+        object-fit: contain;
+    }
+
+    > div {
+
+        > h1 {
+            font-size: $nonres_font_size_large;
+        }
+
+        > p {
+            font-size: $nonres_font_size_small;
+            text-align: justify;
+            padding: $nonres_spacing_small;
+        }
+    }
+
+    @media (min-width: 600px) and (max-width: 1200px) {
+        align-items: flex-start;
+        width: calc($res_width_large + calc($res_width_large/10));
+
+        > img {
+            width: calc($nonres_width_medium/1.5);
+        }
+    }
+
+    @media (max-width: 600px) {
+        top: calc($nonres_spacing_small*3);
+
+        > img {
+            position: absolute;
+            top: calc(calc(calc(100vh/2) - calc((calc($nonres_width_medium/1.5) * (3/2)) / 2)) - calc($nonres_spacing_small*3));
+            width: calc($nonres_width_medium/1.5);
+            z-index: -1;
+        }
+    }
+}
+
+

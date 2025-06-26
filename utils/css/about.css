@@ -1,3 +1,43 @@
-
+.Founder {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80vw;
+  min-height: 100vh;
+}
+.Founder > img {
+  width: 400px;
+  aspect-ratio: 2/3;
+  object-fit: contain;
+}
+.Founder > div > h1 {
+  font-size: 32px;
+}
+.Founder > div > p {
+  font-size: 17px;
+  text-align: justify;
+  padding: 20px;
+}
+@media (min-width: 600px) and (max-width: 1200px) {
+  .Founder {
+    align-items: flex-start;
+    width: 88vw;
+  }
+  .Founder > img {
+    width: 266.6666666667px;
+  }
+}
+@media (max-width: 600px) {
+  .Founder {
+    top: 60px;
+  }
+  .Founder > img {
+    position: absolute;
+    top: calc(50vh - 200px - 60px);
+    width: 266.6666666667px;
+    z-index: -1;
+  }
+}
 
 /*# sourceMappingURL=about.css.map */

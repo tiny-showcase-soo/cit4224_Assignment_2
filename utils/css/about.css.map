@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":[],"names":[],"mappings":"","file":"about.css"}
+{"version":3,"sourceRoot":"","sources":["../scss/about.scss","../scss/variable.scss"],"names":[],"mappings":"AAEA;EACI;EACA;EACA;EACA;EACA,OCHc;EDId;;AAEA;EACI,OCLc;EDMd;EACA;;AAKA;EACI,WCjBa;;ADoBjB;EACI,WCvBa;EDwBb;EACA,SCZW;;ADgBnB;EA3BJ;IA4BQ;IACA;;EAEA;IACI;;;AAIR;EApCJ;IAqCQ;;EAEA;IACI;IACA;IACA;IACA","file":"about.css"}
