@@ -1,3 +1,143 @@
+.Return {
+  position: relative;
+  top: 140px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 80vw;
+  height: 70px;
+}
+@media (max-width: 1200px) {
+  .Return {
+    top: 70px;
+  }
+}
+.Return > a {
+  display: flex;
+  align-items: center;
+  font-size: 32px;
+  text-decoration: none;
+  color: rgb(40, 40, 40);
+}
+.Return > a > img {
+  width: 52.5px;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+}
 
+.Product {
+  position: relative;
+  top: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+}
+@media (max-width: 1200px) {
+  .Product {
+    top: 70px;
+  }
+}
+.Product > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+}
+@media (max-width: 1200px) {
+  .Product > div {
+    width: 90%;
+  }
+}
+@media (max-width: 1200px) and (max-width: 600px) {
+  .Product > div {
+    width: 100%;
+  }
+}
+.Product > div > div {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+}
+.Product > div > div > img,
+.Product > div > div > div,
+.Product > div > div > button {
+  margin: 0 20px;
+}
+@media (max-width: 600px) {
+  .Product > div > div > img,
+  .Product > div > div > div,
+  .Product > div > div > button {
+    margin: 0 10px;
+  }
+}
+.Product > div > div > img {
+  height: 140px;
+  aspect-ratio: 2/3;
+  object-fit: contain;
+}
+.Product > div > div > div {
+  display: flex;
+  flex-direction: column;
+  margin-right: auto;
+}
+.Product > div > div > button {
+  border: none;
+  padding: 10px 0;
+  width: 105px;
+  cursor: pointer;
+}
+.Product > div > div > button:nth-of-type(1) {
+  background-color: #8DFF89;
+}
+.Product > div > div > button:nth-of-type(2) {
+  background-color: #FF6363;
+}
+.Product > div > div:nth-of-type(1) {
+  background: linear-gradient(90deg, rgba(0, 210, 189, 0), rgb(0, 210, 189), rgba(0, 210, 189, 0));
+}
+.Product > div > div:nth-of-type(2) {
+  background: linear-gradient(90deg, rgba(0, 153, 137, 0), rgb(0, 153, 137), rgba(0, 153, 137, 0));
+}
+
+.Payment {
+  position: relative;
+  top: 140px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 80%;
+  height: 70px;
+}
+@media (max-width: 1200px) {
+  .Payment {
+    width: 90%;
+    top: 70px;
+  }
+}
+@media (max-width: 1200px) and (max-width: 600px) {
+  .Payment {
+    width: 100%;
+  }
+}
+.Payment > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: rgb(40, 40, 40);
+  background-color: rgb(241, 255, 90);
+  padding: 10px 0;
+  margin: 0 20px;
+  width: 140px;
+}
+@media (max-width: 600px) {
+  .Payment > a {
+    margin: 0 10px;
+  }
+}
 
 /*# sourceMappingURL=cart.css.map */

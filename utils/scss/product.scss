@@ -48,6 +48,18 @@
             cursor: pointer;
         }
 
+        > a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            color: $standard_black;
+            padding: calc($nonres_spacing_small/2);
+            margin-top: $nonres_spacing_small;
+            background-color: $standard_red;
+            width: 100%;
+        }
+
         @media (min-width: 600px) and (max-width: 1200px) {
             margin-left: 50%;
         }
@@ -92,6 +104,7 @@
                     border: none;
                     border-radius: $nonres_border_radius_medium;
                     background: linear-gradient(90deg, $standard_cyan, $standard_purple);
+                    cursor: pointer;
                 }
             } 
         }
