@@ -10,6 +10,7 @@
     align-items: flex-start;
     justify-items: center;
     font-size: $nonres_font_size_small;
+    margin-bottom: 100px;
 
     > div:nth-of-type(1) {
         display: flex;
@@ -87,6 +88,7 @@
                     width: calc($nonres_height_small*1.5);
                     aspect-ratio: 1/1;
                     object-fit:contain;
+                    cursor: pointer;
                 }
             }
 
