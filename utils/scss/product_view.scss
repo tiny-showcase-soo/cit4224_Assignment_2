@@ -1,0 +1,60 @@
+@use 'variable' as *;
+
+.ProductView {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    height: 100vh;
+
+    @media (max-width: 600px) {
+        flex-direction: column;
+    }
+
+    > img {
+        transform: rotate(-90deg);
+        width: $nonres_width_medium;
+        aspect-ratio: 2/3;
+        object-fit: contain;
+
+        @media (max-width: 1200px) {
+            width: calc($nonres_width_medium*0.75);
+        }
+    }
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        height: 80%;
+
+        > p {
+            text-align: justify;
+        }
+
+        > p:nth-of-type(1),
+        > p:nth-of-type(3) {
+            font-size: $nonres_font_size_large;
+        }
+
+        > p:nth-of-type(2),
+        > p:nth-of-type(4) {
+            font-size: $nonres_spacing_small;
+        }
+
+        > a {
+            text-decoration: none;
+            color: $standard_black;
+            font-size: $nonres_font_size_small;
+            border: 1px solid $standard_black;
+            border-radius: $nonres_border_radius_medium;
+            padding: calc($nonres_spacing_small/2) $nonres_spacing_small;
+            background-color: $standard_green;
+            cursor: pointer;
+        }
+    }
+}
+
+
+
