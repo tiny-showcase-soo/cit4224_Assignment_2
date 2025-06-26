@@ -1,3 +1,86 @@
+.Payment {
+  position: relative;
+  top: 140px;
+  max-width: 400px;
+  margin: 5vh auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.Payment > h1 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #D000C9;
+  text-align: center;
+}
+.Payment > form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.Payment > form > div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+}
+.Payment > form > div > label {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: rgb(40, 40, 40);
+}
+.Payment > form > div > input {
+  padding: 0.75rem 1rem;
+  border: 1px solid #00D2BD;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+.Payment > form > div > input:focus {
+  border: 1.5px solid #D000C9;
+}
+.Payment > form > div[style] {
+  flex-direction: row;
+  gap: 1rem;
+}
+.Payment > form > div[style] > div {
+  flex: 1;
+}
+.Payment > form > button[type=submit] {
+  margin-top: 1.5rem;
+  padding: 0.75rem 0;
+  background: linear-gradient(90deg, #00D2BD, #D000C9);
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.Payment > form > button[type=submit]:hover {
+  background: linear-gradient(90deg, #D000C9, #00D2BD);
+}
 
+@media (max-width: 600px) {
+  .Payment {
+    max-width: 95vw;
+    padding: 1rem;
+  }
+  .Payment > h1 {
+    font-size: 1.3rem;
+  }
+  .Payment > form {
+    gap: 1rem;
+  }
+  .Payment > form > div[style] {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
 
 /*# sourceMappingURL=payment.css.map */
