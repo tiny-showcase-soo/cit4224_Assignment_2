@@ -1,3 +1,115 @@
-
+.Product {
+  position: relative;
+  top: 140px;
+  display: grid;
+  grid-template-columns: 30% 70%;
+  width: 100vw;
+  min-height: 100vh;
+  align-items: flex-start;
+  justify-items: center;
+  font-size: 17px;
+}
+.Product > div:nth-of-type(1) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.Product > div:nth-of-type(1) > div {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.Product > div:nth-of-type(1) > div > input {
+  margin: 0 20px 20px 0;
+  border-radius: 20px;
+  width: 200px;
+  height: 35px;
+}
+.Product > div:nth-of-type(1) > div > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 20px 20px 0;
+  height: 35px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.Product > div:nth-of-type(1) > p {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  cursor: pointer;
+}
+@media (min-width: 600px) and (max-width: 1200px) {
+  .Product > div:nth-of-type(1) {
+    margin-left: 50%;
+  }
+}
+.Product > div:nth-of-type(2) {
+  display: grid;
+  grid-template-columns: 33.33% 33.33% 33.33%;
+  width: 90%;
+}
+.Product > div:nth-of-type(2) > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 300px;
+  aspect-ratio: 2/3;
+}
+.Product > div:nth-of-type(2) > div > div:nth-of-type(1) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Product > div:nth-of-type(2) > div > div:nth-of-type(1) > img {
+  width: 105px;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+}
+.Product > div:nth-of-type(2) > div > div:nth-of-type(2) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.Product > div:nth-of-type(2) > div > div:nth-of-type(2) > button {
+  font-size: 17px;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #00D2BD, #D000C9);
+}
+@media (min-width: 600px) and (max-width: 1200px) {
+  .Product > div:nth-of-type(2) {
+    grid-template-columns: 50% 50%;
+  }
+}
+@media (max-width: 600px) {
+  .Product > div:nth-of-type(2) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+}
+@media (min-width: 600px) and (max-width: 1200px) {
+  .Product {
+    top: 70px;
+  }
+}
+@media (max-width: 600px) {
+  .Product {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
 
 /*# sourceMappingURL=product.css.map */
