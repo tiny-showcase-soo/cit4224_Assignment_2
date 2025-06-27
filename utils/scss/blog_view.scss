@@ -1,0 +1,74 @@
+@use 'variable' as *;
+
+.BlogView {
+    position: relative;
+    top: calc($nonres_height_small*2);
+    max-width: 700px;
+    margin: 5vh auto 0 auto;
+    padding: 2rem 1rem;
+    background: white;
+    border-radius: $nonres_border_radius_medium;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 6;
+
+    @media (max-width: 1200px) {
+        top: $nonres_height_small;
+
+        @media (max-width: 600px) {
+            top: calc($nonres_height_small/2)
+        }
+    }
+
+    > h1 {
+        font-size: 2rem;
+        color: $standard_purple;
+        margin-bottom: 1.2rem;
+        text-align: center;
+    }
+    > img {
+        width: 120px;
+        height: 120px;
+        object-fit: contain;
+        margin-bottom: 1.2rem;
+    }
+    > .subtitle {
+        font-size: 1.1rem;
+        color: $standard_black;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+    > section {
+        width: 100%;
+        margin-bottom: 1.5rem;
+        > h2 {
+            font-size: 1.1rem;
+            color: $standard_cyan;
+            margin-bottom: 0.5rem;
+        }
+        > p, > ol {
+            font-size: 1rem;
+            color: $standard_black;
+            margin-bottom: 0.5rem;
+        }
+        > ol {
+            padding-left: 1.2rem;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .BlogView {
+        max-width: 98vw;
+        padding: 1rem;
+        > h1 {
+            font-size: 1.2rem;
+        }
+        > img {
+            width: 80px;
+            height: 80px;
+        }
+    }
+}

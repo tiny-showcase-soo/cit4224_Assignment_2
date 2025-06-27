@@ -1,0 +1,75 @@
+.BlogView {
+  position: relative;
+  top: 140px;
+  max-width: 700px;
+  margin: 5vh auto 0 auto;
+  padding: 2rem 1rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 6;
+}
+@media (max-width: 1200px) {
+  .BlogView {
+    top: 70px;
+  }
+}
+@media (max-width: 1200px) and (max-width: 600px) {
+  .BlogView {
+    top: 35px;
+  }
+}
+.BlogView > h1 {
+  font-size: 2rem;
+  color: #D000C9;
+  margin-bottom: 1.2rem;
+  text-align: center;
+}
+.BlogView > img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 1.2rem;
+}
+.BlogView > .subtitle {
+  font-size: 1.1rem;
+  color: rgb(40, 40, 40);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.BlogView > section {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+.BlogView > section > h2 {
+  font-size: 1.1rem;
+  color: #00D2BD;
+  margin-bottom: 0.5rem;
+}
+.BlogView > section > p, .BlogView > section > ol {
+  font-size: 1rem;
+  color: rgb(40, 40, 40);
+  margin-bottom: 0.5rem;
+}
+.BlogView > section > ol {
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 600px) {
+  .BlogView {
+    max-width: 98vw;
+    padding: 1rem;
+  }
+  .BlogView > h1 {
+    font-size: 1.2rem;
+  }
+  .BlogView > img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/*# sourceMappingURL=blog_view.css.map */
