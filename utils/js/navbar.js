@@ -30,6 +30,10 @@ let links = [
         link: '/page/about.html'
     },
     {
+        name: 'BLOGS',
+        link: '/page/blog.html'
+    },
+    {
         name: 'LOGIN',
         link: '/page/login.html'
     }
